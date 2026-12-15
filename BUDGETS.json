@@ -1,0 +1,62 @@
+{
+ "short:G3": {
+  "budget": 3406,
+  "target_ms": 26,
+  "calibration_ms": 24.79
+ },
+ "short:BF_NO_CLUE": {
+  "budget": 2947,
+  "target_ms": 26,
+  "calibration_ms": 24.52
+ },
+ "short:ONE_CLUE": {
+  "budget": 2481,
+  "target_ms": 26,
+  "calibration_ms": 25.65
+ },
+ "short:V8_HUMAN4": {
+  "budget": 1143,
+  "target_ms": 26,
+  "calibration_ms": 25.85
+ },
+ "short:SELECTED6": {
+  "budget": 671,
+  "target_ms": 26,
+  "calibration_ms": 24.74
+ },
+ "short:RANDOM6_0": {
+  "budget": 1364,
+  "target_ms": 26,
+  "calibration_ms": 26.06
+ },
+ "long:G3": {
+  "budget": 18000,
+  "target_ms": 65,
+  "calibration_ms": 65.12
+ },
+ "long:BF_NO_CLUE": {
+  "budget": 18574,
+  "target_ms": 65,
+  "calibration_ms": 68.89
+ },
+ "long:ONE_CLUE": {
+  "budget": 11961,
+  "target_ms": 65,
+  "calibration_ms": 66.39
+ },
+ "long:V8_HUMAN4": {
+  "budget": 9000,
+  "target_ms": 65,
+  "calibration_ms": 64.94
+ },
+ "long:SELECTED6": {
+  "budget": 5693,
+  "target_ms": 65,
+  "calibration_ms": 64.48
+ },
+ "long:RANDOM6_0": {
+  "budget": 7720,
+  "target_ms": 65,
+  "calibration_ms": 66.3
+ }
+}

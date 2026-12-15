@@ -1,0 +1,56 @@
+
+== synthetic
+  short:G3            63.23% 1214/1920 fp=40 24.4ms ops=1864 [289, 307, 240, 378]
+  short:BF_NO_CLUE    63.18% 1213/1920 fp=42 21.19ms ops=1576 [284, 305, 249, 375]
+  short:ONE_CLUE      60.05% 1153/1920 fp=41 22.59ms ops=1333 [238, 301, 247, 367]
+  short:V8_HUMAN4     51.51% 989/1920 fp=28 22.72ms ops=765 [197, 258, 212, 322]
+  short:SELECTED6     45.62% 876/1920 fp=26 25.6ms ops=525 [173, 232, 194, 277]
+  short:RANDOM6_0     52.34% 1005/1920 fp=30 25.4ms ops=887 [216, 268, 196, 325]
+  short:RANDOM6_1     52.03% 999/1920 fp=31 25.21ms ops=886 [215, 265, 191, 328]
+  short:RANDOM6_2     52.14% 1001/1920 fp=29 25.22ms ops=889 [215, 269, 190, 327]
+  long:G3             82.45% 1583/1920 fp=54 59.37ms ops=4659 [375, 414, 374, 420]
+  long:BF_NO_CLUE     83.07% 1595/1920 fp=58 57.24ms ops=4502 [379, 416, 375, 425]
+  long:ONE_CLUE       76.41% 1467/1920 fp=58 57.7ms ops=3650 [329, 384, 344, 410]
+  long:V8_HUMAN4      76.41% 1467/1920 fp=53 63.27ms ops=2959 [331, 379, 345, 412]
+  long:SELECTED6      73.96% 1420/1920 fp=54 63.21ms ops=2188 [314, 365, 338, 403]
+  long:RANDOM6_0      74.32% 1427/1920 fp=53 62.6ms ops=2771 [326, 378, 320, 403]
+  long:RANDOM6_1      74.38% 1428/1920 fp=51 62.62ms ops=2772 [329, 379, 312, 408]
+  long:RANDOM6_2      73.96% 1420/1920 fp=49 63.01ms ops=2799 [320, 373, 319, 408]
+   {'level': 'short', 'contrast': 'selected clues - no clues', 'diff_pp': -17.55, 'p': 2e-06, 'wtl': [0, 0, 20], 'time_ratio': 1.208, 'time_matched': False, 'p_holm': 1.9e-05}
+   {'level': 'short', 'contrast': 'one clue - no clues', 'diff_pp': -3.12, 'p': 0.000183, 'wtl': [2, 1, 17], 'time_ratio': 1.066, 'time_matched': True, 'p_holm': 0.000732}
+   {'level': 'short', 'contrast': 'V8 human clues - no clues', 'diff_pp': -11.67, 'p': 2e-06, 'wtl': [0, 0, 20], 'time_ratio': 1.073, 'time_matched': True, 'p_holm': 1.9e-05}
+   {'level': 'short', 'contrast': 'selected clues - random clues', 'diff_pp': -6.55, 'p': 6e-06, 'wtl': [1, 0, 19], 'time_ratio': 1.013, 'time_matched': True, 'p_holm': 2.9e-05}
+   {'level': 'short', 'contrast': 'no clues - G3', 'diff_pp': -0.05, 'p': 1.0, 'wtl': [5, 4, 11], 'time_ratio': 0.868, 'time_matched': False, 'p_holm': 1}
+   {'level': 'long', 'contrast': 'selected clues - no clues', 'diff_pp': -9.11, 'p': 2e-06, 'wtl': [0, 0, 20], 'time_ratio': 1.104, 'time_matched': False, 'p_holm': 1.9e-05}
+   {'level': 'long', 'contrast': 'one clue - no clues', 'diff_pp': -6.67, 'p': 2e-06, 'wtl': [0, 0, 20], 'time_ratio': 1.008, 'time_matched': True, 'p_holm': 1.9e-05}
+   {'level': 'long', 'contrast': 'V8 human clues - no clues', 'diff_pp': -6.67, 'p': 4e-06, 'wtl': [0, 1, 19], 'time_ratio': 1.105, 'time_matched': False, 'p_holm': 2.3e-05}
+   {'level': 'long', 'contrast': 'selected clues - random clues', 'diff_pp': -0.26, 'p': 0.616688, 'wtl': [9, 0, 11], 'time_ratio': 1.007, 'time_matched': True, 'p_holm': 1}
+   {'level': 'long', 'contrast': 'no clues - G3', 'diff_pp': 0.62, 'p': 0.058594, 'wtl': [9, 8, 3], 'time_ratio': 0.964, 'time_matched': True, 'p_holm': 0.175781}
+
+== textbook
+  short:G3            79.53% 509/640 fp=0 16.34ms ops=1300 [110, 144, 95, 160]
+  short:BF_NO_CLUE    84.38% 540/640 fp=0 14.9ms ops=1124 [120, 149, 111, 160]
+  short:ONE_CLUE      85.31% 546/640 fp=0 15.18ms ops=793 [100, 158, 128, 160]
+  short:V8_HUMAN4     75.47% 483/640 fp=0 19.1ms ops=563 [100, 123, 106, 154]
+  short:SELECTED6     69.22% 443/640 fp=0 21.33ms ops=433 [98, 115, 101, 129]
+  short:RANDOM6_0     74.53% 477/640 fp=0 20.88ms ops=652 [105, 125, 92, 155]
+  short:RANDOM6_1     74.06% 474/640 fp=0 21.39ms ops=656 [112, 123, 86, 153]
+  short:RANDOM6_2     74.69% 478/640 fp=0 20.73ms ops=651 [107, 121, 93, 157]
+  long:G3             99.22% 635/640 fp=0 19.76ms ops=1602 [160, 160, 155, 160]
+  long:BF_NO_CLUE    100.00% 640/640 fp=0 16.64ms ops=1273 [160, 160, 160, 160]
+  long:ONE_CLUE       95.47% 611/640 fp=0 24.31ms ops=1455 [131, 160, 160, 160]
+  long:V8_HUMAN4      96.56% 618/640 fp=0 31.1ms ops=1273 [138, 160, 160, 160]
+  long:SELECTED6      95.78% 613/640 fp=0 34.65ms ops=1123 [144, 159, 150, 160]
+  long:RANDOM6_0      95.47% 611/640 fp=0 33.79ms ops=1351 [152, 157, 142, 160]
+  long:RANDOM6_1      93.75% 600/640 fp=0 35.64ms ops=1436 [150, 154, 136, 160]
+  long:RANDOM6_2      93.44% 598/640 fp=0 34.76ms ops=1419 [147, 153, 138, 160]
+   {'level': 'short', 'contrast': 'selected clues - no clues', 'diff_pp': -15.16, 'p': 2e-06, 'wtl': [0, 0, 20], 'time_ratio': 1.432, 'time_matched': False, 'p_holm': 1.9e-05}
+   {'level': 'short', 'contrast': 'one clue - no clues', 'diff_pp': 0.94, 'p': 0.441162, 'wtl': [10, 5, 5], 'time_ratio': 1.019, 'time_matched': True, 'p_holm': 0.441162}
+   {'level': 'short', 'contrast': 'V8 human clues - no clues', 'diff_pp': -8.91, 'p': 1.5e-05, 'wtl': [1, 0, 19], 'time_ratio': 1.282, 'time_matched': False, 'p_holm': 9.2e-05}
+   {'level': 'short', 'contrast': 'selected clues - random clues', 'diff_pp': -5.21, 'p': 0.001261, 'wtl': [4, 0, 16], 'time_ratio': 1.016, 'time_matched': True, 'p_holm': 0.005043}
+   {'level': 'short', 'contrast': 'no clues - G3', 'diff_pp': 4.84, 'p': 8e-06, 'wtl': [18, 2, 0], 'time_ratio': 0.911, 'time_matched': True, 'p_holm': 6.1e-05}
+   {'level': 'long', 'contrast': 'selected clues - no clues', 'diff_pp': -4.22, 'p': 8e-06, 'wtl': [0, 2, 18], 'time_ratio': 2.082, 'time_matched': False, 'p_holm': 6.1e-05}
+   {'level': 'long', 'contrast': 'one clue - no clues', 'diff_pp': -4.53, 'p': 4e-06, 'wtl': [0, 1, 19], 'time_ratio': 1.461, 'time_matched': False, 'p_holm': 3.4e-05}
+   {'level': 'long', 'contrast': 'V8 human clues - no clues', 'diff_pp': -3.44, 'p': 1.5e-05, 'wtl': [0, 3, 17], 'time_ratio': 1.869, 'time_matched': False, 'p_holm': 9.2e-05}
+   {'level': 'long', 'contrast': 'selected clues - random clues', 'diff_pp': 1.56, 'p': 0.117151, 'wtl': [13, 0, 7], 'time_ratio': 0.998, 'time_matched': True, 'p_holm': 0.234303}
+   {'level': 'long', 'contrast': 'no clues - G3', 'diff_pp': 0.78, 'p': 0.0625, 'wtl': [5, 15, 0], 'time_ratio': 0.842, 'time_matched': False, 'p_holm': 0.1875}
