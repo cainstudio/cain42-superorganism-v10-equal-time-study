@@ -2,7 +2,7 @@
 
 **No. In this engine, spending the time on more search beat spending it on clues.**
 
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · external replications: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open
 
 Internal study, 15 December 2026. The plan, code and budgets were hashed at 21:34 UTC, before the 20 fresh seed batches
 ran. Each version solved 1,920 synthetic tasks at each of two time levels. Clue scoring and clue selection count as time.
@@ -57,3 +57,6 @@ clue version used **more** time than the no-clue version and still solved fewer 
 
 Solved counts should match exactly on a rerun. Times will differ.
 [Protocol](PROTOCOL.md) · [All results](ANALYSIS.json) · Earlier: [V9](https://github.com/cainstudio/cain42-superorganism-v9-clue-invention-evolution), [V9 control study](https://github.com/cainstudio/cain42-v9-control-study)
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
